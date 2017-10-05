@@ -8,3 +8,5 @@
 ## Страницы добавления работ
 ![](https://github.com/moevm/nosql-2017-student_works_archive/blob/master/UI%20Prototypes/Page6.jpg)
 ![](https://github.com/moevm/nosql-2017-student_works_archive/blob/master/UI%20Prototypes/Page7.jpg)
+## Макет
+![](https://github.com/moevm/nosql-2017-student_works_archive/blob/master/UI%20Prototypes/UI.png)
